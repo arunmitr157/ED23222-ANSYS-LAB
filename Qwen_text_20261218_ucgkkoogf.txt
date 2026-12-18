@@ -1,0 +1,1 @@
+General Postprocess → Plot Results → Nodal Solution → Von Mises Stress

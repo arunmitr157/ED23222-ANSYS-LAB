@@ -1,0 +1,11 @@
+ED23222-Analysis-Lab/
+├── README.md                 # Main interactive dashboard
+├── experiments/              # Folder for lab procedures
+│   ├── 01-beam-stress.md
+│   ├── 02-plate-hole.md
+│   ├── 03-l-bracket.md
+│   └── ...
+├── viva/                     # Folder for viva preparation
+│   └── viva-questions.md
+└── assets/                   # Folder for screenshots & diagrams
+    └── .gitkeep

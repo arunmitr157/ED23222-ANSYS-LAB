@@ -1,0 +1,3 @@
+Solution → Define Loads → Apply → Structural → Displacement → On Lines (Left edge) → All DOF
+Solution → Define Loads → Apply → Structural → Pressure → On Lines (Right edge) → Value = 53.33
+Solution → Solve → Current LS

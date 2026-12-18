@@ -1,0 +1,1 @@
+Pre-processor → Mesh Tool → Areas → Set Element Size = 10 → Mesh
